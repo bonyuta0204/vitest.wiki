@@ -35,3 +35,4 @@
   - original source code is `packages/vitest/src/runtime/worker.ts` 
 - `run` methods in `packages/vitest/src/runtime/entry.ts` is called
 - `startTests` methods in `packages/runner/src/run.ts` is called
+- runner is an instance of `VitestTestRunner` which is defined in `packages/vitest/src/runtime/runners/test.ts`
