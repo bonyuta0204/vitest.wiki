@@ -34,3 +34,4 @@
 - the worker's code is `packages/vitest/dist/worker.js`
   - original source code is `packages/vitest/src/runtime/worker.ts` 
 - `run` methods in `packages/vitest/src/runtime/entry.ts` is called
+- `startTests` methods in `packages/runner/src/run.ts` is called
