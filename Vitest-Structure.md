@@ -25,3 +25,4 @@
 - `runFiles` in `packages/vitest/src/node/core.ts` is called
 - `runTests` in `packages/vitest/src/node/pool.ts`
 - `runFiles` in `packages/vitest/src/node/pools/threads.ts` (when threads)
+- create new worker process using [tinypool](https://github.com/tinylibs/tinypool)
