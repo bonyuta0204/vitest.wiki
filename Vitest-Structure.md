@@ -26,4 +26,5 @@
 - `runTests` in `packages/vitest/src/node/pool.ts`
 - `runFiles` in `packages/vitest/src/node/pools/threads.ts` (when threads)
 - create new worker process using [tinypool](https://github.com/tinylibs/tinypool)
-- the worker's source code is `packages/vitest/dist/worker.js`
+- the worker's code is `packages/vitest/dist/worker.js`
+  - original source code is `packages/vitest/src/runtime/worker.ts` 
