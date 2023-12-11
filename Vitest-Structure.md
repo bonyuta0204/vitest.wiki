@@ -1,5 +1,10 @@
 # Key Concepts
 
+<img width="725" alt="スクリーンショット 2023-12-11 23 01 11" src="https://github.com/bonyuta0204/vitest/assets/19663115/aafb86a4-3860-4e85-bbb0-ebac7e67aa9f">
+
+[Link](https://app.diagrams.net/#G1x-nsN1RNxaozRsuPj1chYuIGTyDl8caJ)
+
+
 ## Runner
 
 
