@@ -12,4 +12,5 @@
 
 # Code execution step
 
-actual process is started by `startVitest` in `packages/vitest/src/node/cli-api.ts`
+- actual process is started by `startVitest` in `packages/vitest/src/node/cli-api.ts`
+- start method in `packages/vitest/src/node/core.ts` is called
