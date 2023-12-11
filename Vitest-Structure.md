@@ -4,6 +4,14 @@
 
 
 ## Pool
+- the environment to run tests in 
+- defined pools are..
+  - forks
+  - threads
+  - browser
+  - vmThreads
+  - typescript
+- In the default setup, threads pools are used.
 
 
 ## Executor
