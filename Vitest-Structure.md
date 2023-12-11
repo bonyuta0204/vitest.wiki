@@ -33,3 +33,4 @@
 - create new worker process using [tinypool](https://github.com/tinylibs/tinypool)
 - the worker's code is `packages/vitest/dist/worker.js`
   - original source code is `packages/vitest/src/runtime/worker.ts` 
+- `run` methods in `packages/vitest/src/runtime/entry.ts` is called
